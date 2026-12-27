@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MozTube</title>
+<style>
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #202020;
+  padding: 18px;
+  color: #ff3333;
+  font-size: 27px;
+  font-weight: bold;
+}
+nav {
+  padding: 15px;
+  background: #292929;
+}
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+main {
+  padding: 18px;
+}
+h2 { color: #ff3333; }
+.card {
+  background: #292929;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+</style>
+</head>
+<body>
+<header>▶ MozTube</header>
+<nav>
+<a href="#">Início</a>
+<a href="#">Categorias</a>
+<a href="#">Publicar</a>
+<a href="#">Entrar</a>
+</nav>
+<main>
+<h2>Vídeos em destaque</h2>
+<div class="card">Bem-vindo ao MozTube!</div>
+<div class="card">A tua plataforma de vídeos.</div>
+</main>
+</body>
+</html>
